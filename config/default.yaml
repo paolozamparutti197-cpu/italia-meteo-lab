@@ -136,6 +136,7 @@ github_sync:
   auto_publish: false
   max_file_mb: 25
   publish_files:
+    - index.html
     - .env.example
     - .gitignore
     - README.md
