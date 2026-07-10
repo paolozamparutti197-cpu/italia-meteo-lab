@@ -1,0 +1,10 @@
+stations:
+  - station_id: udine_demo
+    name: Udine demo
+    network: ESEMPIO
+    region: Friuli-Venezia Giulia
+    latitude: 46.063
+    longitude: 13.235
+    elevation_m: 113
+    enabled: true
+

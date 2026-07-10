@@ -1,0 +1,160 @@
+project:
+  name: Italia Meteo Lab
+  timezone: Europe/Rome
+  language: it
+
+paths:
+  database: data/italia_meteo_lab.duckdb
+  raw: data/raw
+  processed: data/processed
+  validated: data/validated
+  exports: data/exports
+  logs: logs
+
+logging:
+  level: INFO
+  retention_days: 30
+
+sources:
+  - id: esempio_locale
+    plugin: local_csv
+    enabled: false
+    path: data/sample_observations.csv
+    delimiter: ";"
+    decimal: ","
+    timezone: Europe/Rome
+    default_network: DEMO-UFFICIALE-SIMULATA
+  - id: arpa_regionali
+    plugin: arpa_stub
+    enabled: false
+    note: "Attivare solo dopo aver configurato un endpoint ufficiale documentato."
+  - id: bolzano_open_data
+    plugin: bolzano_realtime
+    enabled: true
+    categories: [1, 3]
+    language: it
+    replay_hours: 2
+    timeout_seconds: 30
+    note: "Open Data ufficiale Provincia autonoma di Bolzano, realtime, licenza CC0."
+  - id: arpae_emilia_romagna
+    plugin: arpae_realtime
+    enabled: true
+    timeout_seconds: 90
+    max_download_mb: 30
+    replay_hours: 6
+    note: "Flusso JSONL ufficiale ARPAE Emilia-Romagna, aggiornamento ogni 15 minuti."
+  - id: osmer_fvg
+    plugin: osmer_fvg
+    enabled: true
+    replay_days: 7
+    include_retired: false
+    request_delay_seconds: 0.1
+    timeout_seconds: 60
+    note: "Archivio giornaliero ufficiale ARPA FVG/OSMER; stazioni attive scoperte dal catalogo."
+  - id: scia_storico_nazionale
+    plugin: scia_archive
+    enabled: true
+    start_year: 1920
+    end_year: 2022
+    max_download_mb: 80
+    timeout_seconds: 180
+    md5: "a677492bb0d6eed4a95e495176c35b99"
+    note: "Indicatori mensili SCIA/ISPRA pubblicati con permesso su Zenodo, CC BY 4.0."
+  - id: meteohub_nazionale
+    plugin: meteohub
+    enabled: true
+    dataset_patterns: ["dpcn-*", "open-*", "sir-*"]
+    initial_lookback_days: 0.25
+    replay_days: 0.25
+    window_days: 0.25
+    dataset_batch_size: 25
+    max_download_mb: 250
+    only_reliable: true
+    poll_interval_seconds: 5
+    poll_timeout_seconds: 600
+    timeout_seconds: 60
+    note: "Richiede account MeteoHub e METEOHUB_USERNAME/METEOHUB_PASSWORD in .env."
+
+quality_control:
+  ranges:
+    temperature_min: [-60, 55]
+    temperature_max: [-60, 55]
+    temperature_mean: [-60, 55]
+    precipitation: [0, 1000]
+    humidity: [0, 100]
+    pressure: [500, 1100]
+    wind_mean: [0, 75]
+    wind_gust: [0, 120]
+    wind_direction: [0, 360]
+  suspicious_ranges:
+    temperature_min: [-45, 50]
+    temperature_max: [-45, 50]
+    temperature_mean: [-45, 50]
+    precipitation: [0, 500]
+    pressure: [550, 1085]
+    wind_mean: [0, 60]
+    wind_gust: [0, 90]
+  expected_interval_hours: 24
+  gap_warning_hours: 72
+  jump_thresholds:
+    temperature_min: 18
+    temperature_max: 18
+    temperature_mean: 15
+    pressure: 35
+    humidity: 60
+
+climatology:
+  start_year: 1991
+  end_year: 2020
+  minimum_samples: 5
+  percentiles: [1, 2, 5, 10, 50, 90, 95, 98, 99]
+
+detection:
+  lookback_days: 365
+  minimum_reference_samples: 20
+  heatwave_min_days: 3
+  coldwave_min_days: 3
+  wet_spell_min_days: 3
+  drought_days: 30
+  levels:
+    interesting: 0.90
+    noteworthy: 0.95
+    rare: 0.98
+    exceptional: 0.99
+
+dashboard:
+  title: Italia Meteo Lab
+  output: data/exports/dashboard.html
+  embed_plotly: true
+
+github_sync:
+  enabled: false
+  mode: local
+  local_repository: ""
+  remote: origin
+  branch: main
+  auto_publish: false
+  max_file_mb: 25
+  publish_files:
+    - .env.example
+    - .gitignore
+    - README.md
+    - LICENSE
+    - SECURITY.md
+    - CONTRIBUTING.md
+    - pyproject.toml
+    - requirements.txt
+    - avvia_italia_meteo_lab.bat
+    - config/*.yaml
+    - docs/**/*.md
+    - notebooks/README.md
+    - src/**/*.py
+    - tests/**/*.py
+    - data/exports/dashboard.html
+    - data/exports/events.json
+    - data/exports/stations.geojson
+    - data/exports/climatologies.csv
+    - data/exports/status.json
+    - data/exports/report.md
+    - data/exports/report.html
+    - data/exports/CHANGELOG_AUTO.md
