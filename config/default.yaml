@@ -28,6 +28,15 @@ sources:
     plugin: arpa_stub
     enabled: false
     note: "Attivare solo dopo aver configurato un endpoint ufficiale documentato."
+  - id: arpav_veneto
+    plugin: arpav_veneto
+    enabled: true
+    replay_days: 10
+    station_codes: []
+    station_limit: 0
+    max_workers: 6
+    timeout_seconds: 60
+    note: "API ufficiale ARPAV: intera rete degli ultimi 60 giorni giornalieri, automatici e non validati; replay mobile di 10 giorni."
   - id: bolzano_open_data
     plugin: bolzano_realtime
     enabled: true
@@ -82,10 +91,13 @@ quality_control:
     temperature_mean: [-60, 55]
     precipitation: [0, 1000]
     humidity: [0, 100]
+    humidity_min: [0, 100]
+    humidity_max: [0, 100]
     pressure: [500, 1100]
     wind_mean: [0, 75]
     wind_gust: [0, 120]
     wind_direction: [0, 360]
+    solar_radiation: [0, 50]
   suspicious_ranges:
     temperature_min: [-45, 50]
     temperature_max: [-45, 50]
@@ -150,6 +162,7 @@ github_sync:
     - docs/**/*.md
     - notebooks/README.md
     - src/**/*.py
+    - scripts/**/*.py
     - tests/**/*.py
     - data/exports/dashboard.html
     - data/exports/events.json

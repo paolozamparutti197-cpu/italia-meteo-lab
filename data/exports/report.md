@@ -1,11 +1,11 @@
 # Italia Meteo Lab — rapporto automatico
 
-Generato: `2026-07-10T21:37:15.795973+02:00`
+Generato: `2026-07-12T00:02:05.898424+02:00`
 
 ## Stato
 
-- Stazioni: **1616**
-- Osservazioni validate: **502962**
+- Stazioni: **1837**
+- Osservazioni validate: **514999**
 - Eventi rilevati: **333**
 
 ## Eventi recenti

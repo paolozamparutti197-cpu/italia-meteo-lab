@@ -44,6 +44,13 @@ def build_dashboard(settings: Settings, database: Database, logger: logging.Logg
         sources = connection.execute(
             "SELECT * FROM source_metadata ORDER BY source_id"
         ).fetchdf()
+        recent = connection.execute("""
+            SELECT count(DISTINCT station_id) AS station_count,
+              max(observed_at) AS last_observation,
+              count(*) AS observation_count
+            FROM observations_raw
+            WHERE source_id='arpav_veneto'
+        """).fetchone()
 
     output_value = settings.section("dashboard").get(
         "output", "data/exports/dashboard.html"
@@ -67,6 +74,9 @@ def build_dashboard(settings: Settings, database: Database, logger: logging.Logg
             "mapped_station_count": int(
                 stations[["latitude", "longitude"]].notna().all(axis=1).sum()
             ),
+            "arpav_station_count": int(recent[0] or 0),
+            "arpav_last_observation": str(recent[1]) if recent[1] else None,
+            "arpav_observation_count": int(recent[2] or 0),
         },
     }
     plotly_js = (
@@ -151,6 +161,7 @@ footer{text-align:center;color:var(--muted);padding:8px 20px 32px;font-size:.8re
 </style><script>__PLOTLY__</script></head><body>
 <header><div class="eyebrow">Osservatorio climatico nazionale offline</div><h1>__TITLE__</h1><p>Dati reali, climatologie e segnalazioni spiegabili in un'unica vista.</p><div class="header-meta"><span>Generata __GENERATED__</span><span>Normale climatica <b id="headerBaseline"></b></span><span>Non è un servizio di allerta</span></div></header>
 <main><div class="grid">
+<section class="card span12" id="recentDataNotice"><div class="section-head"><div><h2>Dati recenti ARPAV Veneto</h2><div class="subtle">Valori giornalieri automatici degli ultimi giorni: sono provvisori e possono essere corretti o invalidati da ARPAV.</div></div><span class="badge media" id="arpavRecentBadge"></span></div></section>
 <section class="card span3 metric-card"><div class="metric" id="stationCount">0</div><div class="metric-label">stazioni archiviate</div><div class="metric-note" id="mappedCount"></div></section>
 <section class="card span3 metric-card"><div class="metric" id="summaryCount">0</div><div class="metric-label">valori temporali</div><div class="metric-note" id="coverageText"></div></section>
 <section class="card span3 metric-card"><div class="metric" id="climateCount">0</div><div class="metric-label">riferimenti climatici</div><div class="metric-note">media, percentili e trend mensili</div></section>
@@ -171,13 +182,14 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const unique=a=>[...new Set(a.filter(v=>v!==null&&v!==undefined&&v!==''))].sort((a,b)=>String(a).localeCompare(String(b),'it'));
 const fmt=n=>Number(n||0).toLocaleString('it-IT');
 const shortDate=v=>String(v||'n.d.').slice(0,10);
-const labels={temperature_min:'Temperatura minima',temperature_max:'Temperatura massima',temperature_mean:'Temperatura media',temperature_mean_monthly:'Temperatura media mensile',temperature_max_monthly_mean:'Media mensile delle massime',temperature_min_monthly_mean:'Media mensile delle minime',precipitation:'Precipitazione',humidity:'Umidità',pressure:'Pressione',wind_mean:'Vento medio',wind_gust:'Raffica',wind_direction:'Direzione vento'};
+const labels={temperature_min:'Temperatura minima',temperature_max:'Temperatura massima',temperature_mean:'Temperatura media',temperature_mean_monthly:'Temperatura media mensile',temperature_max_monthly_mean:'Media mensile delle massime',temperature_min_monthly_mean:'Media mensile delle minime',precipitation:'Precipitazione',humidity:'Umidità',humidity_min:'Umidità minima',humidity_max:'Umidità massima',pressure:'Pressione',wind_mean:'Vento medio',wind_gust:'Raffica',wind_direction:'Direzione vento',solar_radiation:'Radiazione solare'};
 const variableLabel=v=>labels[v]||v.replaceAll('_',' ');
 const severity={"potenzialmente record":6,"eccezionale":5,"raro":4,"notevole":3,"interessante":2,"normale":1};
 document.getElementById('headerBaseline').textContent=`${D.meta.baseline_start}–${D.meta.baseline_end}`;
 document.getElementById('stationCount').textContent=fmt(D.stations.length);document.getElementById('summaryCount').textContent=fmt(D.meta.summary_count);document.getElementById('climateCount').textContent=fmt(D.meta.climatology_count);document.getElementById('eventCount').textContent=fmt(D.events.length);
 document.getElementById('mappedCount').textContent=`${fmt(D.meta.mapped_station_count)} con coordinate sulla mappa`;document.getElementById('recordCount').textContent=`${fmt(D.events.filter(e=>e.level==='potenzialmente record').length)} potenziali record`;
 document.getElementById('coverageText').textContent=D.meta.coverage_start?`${shortDate(D.meta.coverage_start)} → ${shortDate(D.meta.coverage_end)}`:'copertura non disponibile';
+document.getElementById('arpavRecentBadge').textContent=D.meta.arpav_station_count?`${fmt(D.meta.arpav_station_count)} stazioni · ultimo dato ${shortDate(D.meta.arpav_last_observation)}`:'in attesa di acquisizione';
 
 function addOptions(id,values,labeler=v=>v){const el=document.getElementById(id);unique(values).forEach(v=>el.add(new Option(labeler(v),v)))}
 addOptions('stationRegion',D.stations.map(s=>s.region));addOptions('regionFilter',D.events.map(e=>e.region));addOptions('eventVariableFilter',D.events.map(e=>e.variable),variableLabel);addOptions('levelFilter',D.events.map(e=>e.level));

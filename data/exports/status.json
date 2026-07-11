@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-07-10T21:37:15.795973+02:00",
+  "generated_at": "2026-07-12T00:02:05.898424+02:00",
   "counts": {
-    "stations": 1616,
-    "observations_validated": 502962,
-    "daily_summary": 447849,
-    "monthly_summary": 446748,
-    "annual_summary": 42763,
+    "stations": 1837,
+    "observations_validated": 514999,
+    "daily_summary": 459886,
+    "monthly_summary": 448089,
+    "annual_summary": 44104,
     "climatologies": 19021,
-    "extremes": 10800,
-    "climate_indices": 315,
+    "extremes": 13482,
+    "climate_indices": 1022,
     "detected_events": 333,
-    "source_metadata": 5,
+    "source_metadata": 6,
     "update_log": 10
   },
   "database_schema": 1

@@ -20790,6 +20790,4868 @@
         "created_at": "2026-07-10T15:48:46.427659+02:00",
         "updated_at": "2026-07-10T15:48:46.427659+02:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.82266667,
+          46.3559
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:383",
+        "name": "Cima Pradazzo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2195.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2504163,
+          46.44743181
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:568",
+        "name": "Rovina di Cancia (Q2267)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2267.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.24278045,
+          46.278202
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:235",
+        "name": "Soffranco",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 606.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.09970856,
+          45.24367259
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:175",
+        "name": "Codevigo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 0.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.94947073,
+          45.34701615
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:111",
+        "name": "Legnaro",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 7.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.72081886,
+          45.09313663
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:98",
+        "name": "Concadirame (Rovigo)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 6.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6786399,
+          44.99058314
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:116",
+        "name": "Frassinelle Polesine",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 4.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.28232702,
+          45.88132477
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:100",
+        "name": "Conegliano",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 90.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.005757,
+          45.771498
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:619",
+        "name": "Montebelluna loc. Contea",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 107.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30779083,
+          45.5807425
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:227",
+        "name": "Mogliano Veneto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 5.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5239352,
+          45.71711766
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:204",
+        "name": "Ponte di Piave",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 3.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0070972,
+          45.88205751
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:189",
+        "name": "Valdobbiadene - Bigolino",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 225.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.34189762,
+          45.81168647
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:185",
+        "name": "Vazzola - Tezze",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 40.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39588815,
+          45.64140487
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:187",
+        "name": "Roncade",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 7.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.70706142,
+          45.60316601
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:164",
+        "name": "Eraclea",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": -1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.79133,
+          45.57572
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:662",
+        "name": "Eraclea - Torre di Fine",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": -1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.01758925,
+          45.41626803
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:633",
+        "name": "Verona - Santa Caterina",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 57.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.36725287,
+          45.84468696
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:404",
+        "name": "Astico a Pedescala",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 307.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.57629665,
+          45.72042777
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:147",
+        "name": "Breganze",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 196.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.30843985,
+          45.81551626
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:68",
+        "name": "Castana",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 420.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.20907007,
+          45.62621136
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:88",
+        "name": "Crespadoro",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 374.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2255215,
+          45.68038956
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:77",
+        "name": "Recoaro Mille",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1073.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.52039317,
+          45.52434984
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:451",
+        "name": "Vicenza - Sant'Agostino",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 29.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.92891208,
+          46.29588807
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:239",
+        "name": "Col di Pra'",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 863.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.25026321,
+          46.61342241
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:394",
+        "name": "Monte Piana",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2262.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.30253145,
+          45.03101641
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:113",
+        "name": "Castelnovo Bariano",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 10.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.01059728,
+          45.35084342
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:127",
+        "name": "Buttapietra",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 39.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.25118706,
+          45.2658043
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:119",
+        "name": "Roverchiara",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 17.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.51100804,
+          45.88342502
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:218",
+        "name": "Asiago - aeroporto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1016.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.61748,
+          45.774361
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:618",
+        "name": "Crosara (Marostica)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 429.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.65097222,
+          45.95425001
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:386",
+        "name": "Monte Lisser",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1422.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2376662,
+          45.77777304
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:192",
+        "name": "Passo Xomo (Posina)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1051.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.54097222,
+          46.48119445
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:389",
+        "name": "Casera Doana",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1887.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41035969,
+          46.46094955
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:59",
+        "name": "Domegge di Cadore",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 822.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30351169,
+          46.26152058
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:199",
+        "name": "Longarone",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 435.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.24264349,
+          46.43717725
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:219",
+        "name": "Rovina di Cancia (Borca di Cadore Q1373)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1373.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.58415552,
+          45.13472648
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:152",
+        "name": "Balduina (Sant'Urbano)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 7.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.42663109,
+          45.02166616
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:221",
+        "name": "Trecenta",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 9.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.18136996,
+          45.6085427
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:87",
+        "name": "San Bortolo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 935.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.88807026,
+          45.50931262
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:125",
+        "name": "San Pietro in Cariano",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 127.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.57053751,
+          45.39775173
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:145",
+        "name": "Barbarano Vicentino",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 16.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4193,
+          45.96361667
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:398",
+        "name": "Malga Larici",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1606.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.226352,
+          45.725723
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:625",
+        "name": "Staro (Valli del Pasubio)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 602.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.96646096,
+          46.35236803
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:402",
+        "name": "Biois a Cencenighe",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 770.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.42593677,
+          46.55625348
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:53",
+        "name": "Auronzo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 849.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.12739699,
+          46.53668964
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:237",
+        "name": "Cortina d'Ampezzo - Gilardon",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1271.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.60365549,
+          46.64463814
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:60",
+        "name": "Malga Campobon (San Pietro di Cadore)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1939.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.95947222,
+          46.26238889
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:390",
+        "name": "Malga Losch",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1757.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.42397152,
+          46.65215334
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:91",
+        "name": "Passo Monte Croce Comelico",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1621.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3323414,
+          46.41544389
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:224",
+        "name": "Valle di Cadore",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 794.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.91336346,
+          45.49551578
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:179",
+        "name": "Campodarsego",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 16.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.26177816,
+          45.07114136
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:112",
+        "name": "Rosolina - Po di Tramontana",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": -2.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.84066348,
+          45.84169964
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:156",
+        "name": "Crespano del Grappa",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 404.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.283051,
+          45.218127
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:613",
+        "name": "Chioggia (centro)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.29582046,
+          45.37550277
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:123",
+        "name": "Arcole",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 27.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.77166288,
+          45.45487236
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:129",
+        "name": "Castelnuovo del Garda",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 120.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.21470019,
+          45.70199328
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:278",
+        "name": "Agno a Recoaro Terme",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 471.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.52328382,
+          45.74036652
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:305",
+        "name": "Astico a Lugo di Vicenza",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 143.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.78246745,
+          45.86939886
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:391",
+        "name": "Monte Grappa",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1540.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.77625641,
+          45.71658505
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:144",
+        "name": "Rosa'",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 88.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51561664,
+          46.59389393
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:247",
+        "name": "Casamazzagno",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1342.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.11232905,
+          46.59362172
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:48",
+        "name": "Podestagno (Cortina d'Ampezzo)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1316.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.932629,
+          45.276565
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:611",
+        "name": "Bovolenta",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 8.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.52950565,
+          44.98944662
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:96",
+        "name": "Bagnolo di Po - Pellizzare",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 6.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.57662814,
+          45.03150148
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:99",
+        "name": "San Bellino",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 6.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.00830055,
+          45.21753966
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:117",
+        "name": "Sorga'",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 24.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.89462516,
+          46.01620135
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:217",
+        "name": "Feltre",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 264.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.94469992,
+          46.12827704
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:612",
+        "name": "La Guarda (Cesiomaggiore)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 656.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.29032,
+          46.231666
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:616",
+        "name": "Fortogna (Longarone)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 442.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.63364487,
+          45.09241907
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:121",
+        "name": "Lusia",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 6.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52427035,
+          45.76569434
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:196",
+        "name": "Oderzo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 7.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.7081344,
+          46.57067886
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:136",
+        "name": "Sappada",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1265.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.03859258,
+          45.61935401
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:251",
+        "name": "Bosco Chiesanuova",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1051.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.06888889,
+          45.68341666
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:392",
+        "name": "Monte Tomba",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1624.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.30863411,
+          45.63129614
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:79",
+        "name": "Valdagno",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 229.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.21365428,
+          45.75778254
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:137",
+        "name": "Valli del Pasubio",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 602.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.24470834,
+          46.16467858
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:264",
+        "name": "Belluno - aeroporto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 379.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1845653,
+          46.34666725
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:56",
+        "name": "Forno di Zoldo - Campo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 872.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.09312208,
+          46.37934829
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:55",
+        "name": "Pian del Crep (Val di Zoldo)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1741.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.06900907,
+          46.4371972
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:132",
+        "name": "Pescul",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1402.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.09595652,
+          46.45098415
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:505",
+        "name": "Ponte Rio Cordon (Selva di Cadore)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1764.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.95775646,
+          45.15926189
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:169",
+        "name": "Agna",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.82044,
+          45.65219
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:110",
+        "name": "Cittadella",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 46.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49348723,
+          45.89217558
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:186",
+        "name": "Gaiarine",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 17.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.23496228,
+          45.74894328
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:188",
+        "name": "Villorba",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 41.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.89394125,
+          45.77566742
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:165",
+        "name": "Fossalta di Portogruaro",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 3.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.687142,
+          45.424275
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:621",
+        "name": "Peschiera - Dolci",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 100.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.10933964,
+          45.22973697
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:108",
+        "name": "Salizzole",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 21.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.55281023,
+          45.88022083
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:345",
+        "name": "Gallio",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1176.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.74011907,
+          45.80571942
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:82",
+        "name": "Pove del Grappa - Costalunga",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 669.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41476528,
+          46.07747932
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:216",
+        "name": "Cansiglio - Tramedere",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1022.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.63080725,
+          46.6020538
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:61",
+        "name": "Cordevole di Visdende a Cima Canale",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1246.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.946735,
+          45.898557
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:610",
+        "name": "Fener",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 175.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.93977502,
+          45.9255196
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:245",
+        "name": "Quero",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 252.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.95772698,
+          46.22965097
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:21",
+        "name": "Sant'Andrea (Gosaldo)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1254.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.80606051,
+          45.89728311
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:262",
+        "name": "Valpore (Seren del Grappa)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1271.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8487995,
+          45.18668992
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:182",
+        "name": "Tribano",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 3.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0076803,
+          45.01567605
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:115",
+        "name": "Adria - Bellombra",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": -1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.10445916,
+          45.9021246
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:195",
+        "name": "Farra di Soligo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 169.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.89466078,
+          45.78576616
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:554",
+        "name": "Muson dei Sassi ad Asolo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 94.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.22154715,
+          45.68093386
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:220",
+        "name": "Treviso",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 19.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.11304779,
+          45.78502414
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:183",
+        "name": "Volpago del Montello",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 122.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.12088,
+          45.60991
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:184",
+        "name": "Zero Branco",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 18.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.94668823,
+          45.70491156
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:166",
+        "name": "Lugugnana (Portogruaro)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 0.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.76128681,
+          45.74548888
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:159",
+        "name": "Portogruaro - Lison",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.84874997,
+          45.59957097
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:120",
+        "name": "Dolce'",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 105.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.27291666,
+          45.87316667
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:396",
+        "name": "Campomolon",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1732.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.65923289,
+          45.86245484
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:350",
+        "name": "Valstagna",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 148.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.44352778,
+          46.66519444
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:395",
+        "name": "Casera Coltrondo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1929.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47588889,
+          46.11894444
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:397",
+        "name": "Casera Palantina",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1492.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.57556615,
+          46.57877599
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:246",
+        "name": "Costalta",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1232.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.07313333,
+          46.41521667
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:384",
+        "name": "Col dei Baldi",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1913.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.24555485,
+          46.44219886
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:569",
+        "name": "Rovina di Cancia (Q1690)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1690.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9056263,
+          45.38613829
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:334",
+        "name": "Bacchiglione a Padova Voltabarozzo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 11.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4227919,
+          45.24776886
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:106",
+        "name": "Montagnana",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 12.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.99930835,
+          45.40837847
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:623",
+        "name": "Stra",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 8.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.67713457,
+          45.34272761
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:170",
+        "name": "Teolo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 155.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.02573694,
+          45.60240419
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:122",
+        "name": "Trebaseleghe",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 23.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.94778216,
+          45.69492112
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:102",
+        "name": "Castelfranco Veneto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 49.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.32809643,
+          45.42996715
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:252",
+        "name": "Venezia - Istituto Cavanis",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 18.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.17156147,
+          45.46030398
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:126",
+        "name": "Illasi",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 144.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.73179344,
+          45.36036737
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:253",
+        "name": "Valeggio sul Mincio",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 120.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.35788495,
+          45.57923698
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:146",
+        "name": "Trissino",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 264.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.44015627,
+          46.11907392
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:92",
+        "name": "Col Indes (Tambre)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1181.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36301566,
+          46.15155195
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:93",
+        "name": "Torch",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 593.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.14506095,
+          45.22690363
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:211",
+        "name": "Codevigo - Ca' di Mezzo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.74268777,
+          45.30014284
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:265",
+        "name": "Galzignano - Ca' Demia",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 3.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.024446,
+          45.116383
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:622",
+        "name": "Pettorazza Grimani loc. Botti Barbarighe",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53899329,
+          45.78572084
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:299",
+        "name": "Monticano a Gorgo al Monticano",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 5.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30760378,
+          45.98539025
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:240",
+        "name": "Vittorio Veneto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 123.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48626171,
+          45.45871531
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:160",
+        "name": "Cavallino Treporti",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.92332541,
+          45.54788884
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:124",
+        "name": "Marano di Valpolicella",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 284.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.51869973,
+          45.99327673
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:501",
+        "name": "Dolina Campoluzzo (Monte Lozze)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1768.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.39176197,
+          45.4921808
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:317",
+        "name": "Gua' a Ponte Gua'",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 71.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.58812049,
+          45.78414598
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:139",
+        "name": "Lusiana",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 767.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.46439144,
+          45.66931288
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:134",
+        "name": "Malo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 98.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.25910319,
+          45.6198264
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:140",
+        "name": "Passo Santa Caterina (Valdagno)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 807.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.869723,
+          46.355567
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:223",
+        "name": "Falcade",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1150.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.87823031,
+          46.51528101
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:602",
+        "name": "Monte Cherz",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2010.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.07539462,
+          46.14063559
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:25",
+        "name": "Sospirolo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 426.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.67281842,
+          45.36192058
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:201",
+        "name": "Monte Grande (Teolo)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 465.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8259685,
+          45.03340149
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:231",
+        "name": "Sant'Apollinare (Rovigo)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.92220596,
+          45.07144877
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:114",
+        "name": "Villadose",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 0.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.14155693,
+          45.34941987
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:230",
+        "name": "Campagna Lupia - Valle Averto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 0.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.25603835,
+          45.83331375
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:191",
+        "name": "Molini (Laghi)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 623.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.41482813,
+          45.7509777
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:81",
+        "name": "Monte Summano",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 597.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.41388886,
+          45.93058669
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:74",
+        "name": "Monte Verena",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2008.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30125,
+          46.07508334
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:388",
+        "name": "Faverghera",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1603.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.31830088,
+          46.12987309
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:346",
+        "name": "La Secca",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 386.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.88627778,
+          46.47569444
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:382",
+        "name": "Monti Alti di Ornella",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2227.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.82249512,
+          46.48343791
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:80",
+        "name": "Passo Pordoi",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2154.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35657766,
+          46.39415044
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:17",
+        "name": "Perarolo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 525.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.07691963,
+          46.54916889
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:385",
+        "name": "Ra Valles",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2592.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.07247911,
+          46.07841194
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:266",
+        "name": "Santa Giustina Bellunese",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 278.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.75218331,
+          45.59472035
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:177",
+        "name": "Grantorto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 32.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.92027581,
+          45.66983651
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:292",
+        "name": "Muson dei Sassi a Castelfranco Veneto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 42.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.24608334,
+          45.98658333
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:464",
+        "name": "Nogarolo di Tarzo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 329.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.07746832,
+          45.64137219
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:425",
+        "name": "Bibione",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 0.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7659099,
+          45.51796066
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:118",
+        "name": "Bardolino - Calmasino",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 160.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.86569445,
+          45.77313889
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:387",
+        "name": "Monte Baldo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1756.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3697627,
+          45.59010662
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:315",
+        "name": "Agno a Ponte Brogliano",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 155.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.34330714,
+          45.80132477
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:190",
+        "name": "Brustole' (Velo d'Astico)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 331.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.65407532,
+          45.51669272
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:600",
+        "name": "Grumolo delle Abbadesse",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 26.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.45476825,
+          45.62061319
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:614",
+        "name": "Isola Vicentina",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 72.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.16838889,
+          45.7285
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:393",
+        "name": "Passo Campogrosso",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1462.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.61226574,
+          45.94933182
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:248",
+        "name": "Piana di Marcesina - Rendole",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1310.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.03319083,
+          46.27804651
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:19",
+        "name": "Agordo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 585.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.17508664,
+          46.52744551
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:47",
+        "name": "Faloria",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2235.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.96341809,
+          46.48945123
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:575",
+        "name": "Rio Chiesa Alto (Livinallongo)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2125.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39682227,
+          46.18043287
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:236",
+        "name": "San Martino d'Alpago",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 828.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55254488,
+          46.55719592
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:58",
+        "name": "Santo Stefano di Cadore",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 902.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.20626034,
+          46.44327375
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:50",
+        "name": "Villanova (Borca di Cadore)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 967.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.69771962,
+          45.30471743
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:142",
+        "name": "Faedo (Cinto Euganeo)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 250.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.48088305,
+          45.11740196
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:151",
+        "name": "Masi",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 9.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.845461,
+          45.397192
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:234",
+        "name": "Padova",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 11.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.69453713,
+          45.196595
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:551",
+        "name": "Sant'Elena",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 8.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36910037,
+          44.9173386
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:101",
+        "name": "Porto Tolle - Pradon",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": -3.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.94236996,
+          45.77892133
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:197",
+        "name": "Maser",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 100.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.201804,
+          45.816843
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:620",
+        "name": "Nervesa della Battaglia",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 80.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1169216,
+          45.43934709
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:167",
+        "name": "Mira",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 3.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2251192,
+          45.80699205
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:73",
+        "name": "Contra' Doppio (Posina)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 724.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.37964132,
+          45.39045584
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:105",
+        "name": "Lonigo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 29.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.54773196,
+          45.65882861
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:83",
+        "name": "Montecchio Precalcino",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 75.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.18480016,
+          45.70401092
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:76",
+        "name": "Turcati (Recoaro Terme)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 714.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.99004162,
+          46.44043805
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:9",
+        "name": "Caprile",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1007.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.87607301,
+          46.49998395
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:3",
+        "name": "Arabba",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1642.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.25007045,
+          46.5764122
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:238",
+        "name": "Misurina",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1743.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58466111,
+          46.48692303
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:268",
+        "name": "Sella Ciampigotto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1783.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.60648596,
+          45.2345589
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:572",
+        "name": "Ospedaletto Euganeo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 9.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.479594,
+          44.978047
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:663",
+        "name": "Pila - Porto Peschereccio (Porto Tolle)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.37967204,
+          45.7232319
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:577",
+        "name": "Breda di Piave - Via Bovon",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 17.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.12185345,
+          45.96032669
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:574",
+        "name": "Follina",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 208.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43991791,
+          45.83694613
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:298",
+        "name": "Monticano a Fontanelle",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 18.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.27596996,
+          45.14632401
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:168",
+        "name": "Chioggia - Sant'Anna",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 0.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.08720348,
+          45.16150338
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:178",
+        "name": "Cavarzere",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": -2.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.81463468,
+          45.60804812
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:510",
+        "name": "Caprino Veronese - Platano",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 275.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.22419922,
+          45.42497835
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:260",
+        "name": "Colognola ai Colli",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 34.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0135023,
+          45.50976063
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:128",
+        "name": "Grezzana",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 156.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.38324121,
+          45.31652621
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:295",
+        "name": "Gua' a Cologna Veneta",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 21.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.28774164,
+          45.15740933
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:131",
+        "name": "Vangadizza (Legnago)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 12.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.470371,
+          45.472077
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:148",
+        "name": "Brendola",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 84.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.29382418,
+          45.53646508
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:409",
+        "name": "Chiampo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 151.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.18131677,
+          45.71889138
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:135",
+        "name": "Rifugio la Guardia (Recoaro Terme)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1130.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.88273666,
+          46.3131289
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:15",
+        "name": "Gares",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1365.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.90478762,
+          46.42867129
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:11",
+        "name": "Malga Ciapela",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1475.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.80160227,
+          46.33914263
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:203",
+        "name": "Passo Valles",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2042.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.40789032,
+          46.19073266
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:348",
+        "name": "Roncadin (Chies d'Alpago)",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1160.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2784802,
+          45.51730828
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:454",
+        "name": "Favaro Veneto",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.65882,
+          45.535854
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:615",
+        "name": "Jesolo - Cortellazzo",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.378313,
+          45.537387
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:617",
+        "name": "Marcon loc. Zuccarello",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58851069,
+          45.66841156
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:163",
+        "name": "Noventa di Piave - Grassaga",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.83262812,
+          45.3724202
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:104",
+        "name": "Villafranca di Verona",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 67.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.73017735,
+          45.78504906
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:232",
+        "name": "Bassano del Grappa",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 127.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.335586,
+          45.867081
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:624",
+        "name": "Tonezza del Cimone",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1134.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.74647606,
+          46.04985912
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:200",
+        "name": "Lamon - Sala",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 650.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.82713557,
+          46.03210396
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:67",
+        "name": "Monte Avena",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1415.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.00683651,
+          46.51873107
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:37",
+        "name": "Passo Falzarego",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 2090.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.15448034,
+          46.04834616
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:22",
+        "name": "Sant'Antonio Tortal",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 544.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.020877,
+          45.945242
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:28",
+        "name": "Monte Cesen",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 1552.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.22486099,
+          45.54832483
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:71",
+        "name": "San Giovanni Ilarione",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 317.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.66198536,
+          45.44957583
+        ]
+      },
+      "properties": {
+        "station_id": "arpav:149",
+        "name": "Montegalda",
+        "network": "ARPAV Veneto",
+        "region": "Veneto",
+        "elevation_m": 22.0,
+        "timezone": "Europe/Rome",
+        "active": true,
+        "metadata_json": "{}",
+        "created_at": "2026-07-11T23:35:06.087676+02:00",
+        "updated_at": "2026-07-11T23:36:16.494131+02:00"
+      }
     }
   ]
 }

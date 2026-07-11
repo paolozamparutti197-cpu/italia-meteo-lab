@@ -12,10 +12,15 @@ from ..config import Settings
 from ..database import Database
 
 
-def validate_observations(settings: Settings, database: Database, logger: logging.Logger) -> dict[str, int]:
+def validate_observations(
+    settings: Settings, database: Database, logger: logging.Logger,
+    source_id: str | None = None,
+) -> dict[str, int]:
     """Ricostruisce il livello validato senza modificare il livello grezzo."""
+    source_filter = "WHERE source_id=?" if source_id else ""
+    parameters = [source_id] if source_id else []
     with database.connect(read_only=True) as connection:
-        raw = connection.execute("""
+        raw = connection.execute(f"""
             SELECT observation_id, station_id, observed_at, variable, value, unit,
                    source_quality, source_id
             FROM (
@@ -23,11 +28,11 @@ def validate_observations(settings: Settings, database: Database, logger: loggin
                 PARTITION BY source_id, station_id, observed_at, variable
                 ORDER BY ingested_at DESC, observation_id DESC
               ) AS revision_rank
-              FROM observations_raw
+              FROM observations_raw {source_filter}
             )
             WHERE revision_rank=1
             ORDER BY station_id, variable, observed_at
-        """).fetchdf()
+        """, parameters).fetchdf()
     if raw.empty:
         logger.warning("Controllo qualità: nessuna osservazione grezza")
         return {"valid": 0, "suspect": 0, "rejected": 0, "derived": 0}
@@ -90,7 +95,10 @@ def validate_observations(settings: Settings, database: Database, logger: loggin
 
     # Anomalia locale robusta: mediana stagionale e MAD non assumono normalità.
     raw["month"] = raw["observed_at"].dt.month
-    for _, group in raw.groupby(["station_id", "variable", "month"]):
+    # Gli indicatori climatologici mensili SCIA sono già aggregati e non sono
+    # confrontabili con il controllo robusto pensato per osservazioni meteo.
+    anomaly_candidates = raw[raw["variable"].isin(ranges)]
+    for _, group in anomaly_candidates.groupby(["station_id", "variable", "month"]):
         if len(group) < 8:
             continue
         median = float(group["value"].median())
@@ -111,10 +119,19 @@ def validate_observations(settings: Settings, database: Database, logger: loggin
     derived = _derive_variables(raw, quality)
     all_validated = pd.concat([validated, derived], ignore_index=True) if not derived.empty else validated
     with database.connect() as connection:
-        connection.execute("DELETE FROM observations_validated")
+        if source_id:
+            connection.execute("""
+                DELETE FROM observations_validated
+                WHERE station_id IN (
+                  SELECT DISTINCT station_id FROM observations_raw WHERE source_id=?
+                )
+            """, [source_id])
+        else:
+            connection.execute("DELETE FROM observations_validated")
         connection.register("validated_frame", all_validated)
         connection.execute("INSERT INTO observations_validated SELECT * FROM validated_frame")
-    output = settings.path("validated") / "observations_validated.csv"
+    suffix = f"_{source_id}" if source_id else ""
+    output = settings.path("validated") / f"observations_validated{suffix}.csv"
     all_validated.to_csv(output, index=False)
     counts = {name: int((quality == name).sum()) for name in ("valid", "suspect", "rejected")}
     counts["derived"] = len(derived)
@@ -130,7 +147,14 @@ def _downgrade(quality: np.ndarray, scores: np.ndarray, idx: int, new: str, scor
 
 
 def _derive_variables(raw: pd.DataFrame, quality: np.ndarray) -> pd.DataFrame:
-    good = raw.loc[quality != "rejected", ["station_id", "observed_at", "variable", "value"]]
+    derivation_inputs = {
+        "temperature_min", "temperature_max", "temperature_mean",
+        "humidity", "wind_mean",
+    }
+    good = raw.loc[
+        (quality != "rejected") & raw["variable"].isin(derivation_inputs),
+        ["station_id", "observed_at", "variable", "value"],
+    ]
     if good.empty:
         return pd.DataFrame(columns=["observation_id", "station_id", "observed_at", "variable", "value", "unit", "quality", "quality_score", "flags_json", "is_derived", "validated_at"])
     pivot = good.pivot_table(index=["station_id", "observed_at"], columns="variable", values="value", aggfunc="mean").reset_index()

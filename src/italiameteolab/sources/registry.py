@@ -4,6 +4,7 @@ from pathlib import Path
 
 from .arpa_stub import ArpaRegionalStub
 from .arpae_realtime import ArpaeRealtimeSource
+from .arpav_veneto import ArpavVenetoSource
 from .base import DataSource
 from .bolzano_realtime import BolzanoRealtimeSource
 from .local_csv import LocalCsvSource
@@ -25,6 +26,8 @@ def build_source(root: Path, config: dict[str, object]) -> DataSource:
         return MeteoHubSource(source_id, config, root)
     if plugin == "arpae_realtime":
         return ArpaeRealtimeSource(source_id, config, root)
+    if plugin == "arpav_veneto":
+        return ArpavVenetoSource(source_id, config, root)
     if plugin == "osmer_fvg":
         return OsmerFvgSource(source_id, config, root)
     if plugin == "scia_archive":
