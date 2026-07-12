@@ -15,3 +15,6 @@ def test_minimal_dashboard_is_offline(settings, database, logger):
     assert "Climate Detective · classifica nazionale" in text
     assert "Serie, normale e anomalie" in text
     assert "Stato delle fonti" in text
+    assert 'id="stationActivity"' in text
+    assert "Solo attive negli ultimi 7 giorni" in text
+    assert "live_cutoff" in text
